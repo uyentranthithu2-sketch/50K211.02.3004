@@ -1,0 +1,35 @@
+# 5.2. Viết chương trình có sử dụng hàm thực hiện các yêu cầu sau:
+# - Hàm Input(): nhập một số nguyên n (n>0) và n số nguyên lưu trữ vào một List L;
+# - Hàm Search(L): Tìm và trả về số nhỏ nhất và lớn nhất trong List L;
+# - Hàm Output(max, min): In lên màn hình số lớn nhất max và bé nhất min;
+# Lưu ý: không được sử dụng hàm chuẩn max() và min() trong Python.
+# n=5
+# 10
+# 15
+# 3
+# 2
+# 7
+# 15 2
+def Input(): #nhap n va n so lưu vào list 
+    n=int(input('n='))
+    if n>0:
+        L=[] 
+        for i in range(n):
+            so=int(input())
+            L.append(so)
+    return L
+def Search(L):
+    lonnhat=L[0] # Khởi tạo giá trị lớn nhất và nhỏ nhất bằng phần tử đầu tiên
+    nhonhat=L[0]
+    for i in range(1,len(L)):
+        if L[i]>lonnhat:
+            lonnhat=L[i]
+        if L[i]<nhonhat: 
+            nhonhat=L[i] 
+    return lonnhat, nhonhat 
+def Output(lonnhat,nhonhat):
+    print(lonnhat,nhonhat)
+L=Input()
+lonnhat,nhonhat=Search(L)
+Output(lonnhat,nhonhat) 
+    

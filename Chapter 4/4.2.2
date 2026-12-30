@@ -1,0 +1,21 @@
+def nhap():
+    n=int(input('n='))
+    if n>=2:
+        return n
+
+def inkq(n):
+    for i in range (1,n+1): 
+        if i%2==0:
+            print(i,end=' ')
+    print()
+   
+def tieptuc():            
+    while True:
+        n = nhap()
+        inkq(n) 
+        tieptukkk =input('Continue?')
+        if tieptukkk=='K' or tieptukkk=='k':  
+            break  
+        if n>0:
+        tieptuc()  
+    

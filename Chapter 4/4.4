@@ -1,0 +1,20 @@
+def nhap():
+    print('Input 3 numbers:')
+    a=int(input('a='))
+    b=int(input('b=')) 
+    c=int(input('c='))
+    return  a,b,c
+
+def max3(a,b,c):
+    max=a
+    if b>max:
+        max=b 
+    if c>max:
+        max=c 
+    return max
+def inkq(max):
+        print(f'Max number: {max}')
+
+a,b,c=nhap()                
+max=max3(a,b,c)        
+inkq(max)                

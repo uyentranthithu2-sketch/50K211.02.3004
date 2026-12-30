@@ -1,0 +1,21 @@
+# Bài 5.8 — Cộng hai ma trận
+# Đề bài:
+# Nhập từ bàn phím hai số nguyên mvà n, cùng các phần tử của hai ma trận Avà Bcó kích thước m×n. Tính và in ra ma trận C=A+B.
+# Ví dụ:
+# A=[■(1&3&1@1&0&0)],B=[■(0&5&5@7&5&0)]
+# C=A+B=[■(1+0&3+5&1+5@1+7&0+5&0+0)]=[■(1&8&6@8&5&0)]
+
+m = int(input("Nhập số hàng m: "))
+n = int(input("Nhập số cột n: "))
+
+print("Nhập ma trận A:")
+A = [[int(input(f"A[{i}][{j}] = ")) for j in range(n)] for i in range(m)]
+
+print("Nhập ma trận B:")
+B = [[int(input(f"B[{i}][{j}] = ")) for j in range(n)] for i in range(m)]
+
+C = [[A[i][j] + B[i][j] for j in range(n)] for i in range(m)]
+
+print("Ma trận C = A + B là:")
+for row in C:
+    print(row)

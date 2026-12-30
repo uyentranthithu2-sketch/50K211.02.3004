@@ -1,0 +1,48 @@
+# 5.3. Nhập từ bàn phím một số nguyên n (n>0), và n số nguyên lưu trữ vào một List.
+# In lên màn hình:
+# - Số lượng các số nguyên DƯƠNG
+# - Trung bình cộng của các số nguyên chẵn được lưu trữ trong
+# List trên.
+# n=5                           
+# -2
+# -1
+# 2
+# 7
+# SND=3
+# TBC=2.0
+def Nhap():
+    n=int(input('n='))
+    if n>0:
+        L=[]
+        for i in range(n):
+            so=int(input())
+            L.append(so)
+    return L
+def TinhSND (L):
+    demSND=0 
+    for i in range(0,len(L),1):
+        if L[i]>0:
+            demSND=demSND+1
+    print('SND=',demSND,sep='')  
+    return demSND
+def TinhTBC(L):
+    tong =0
+    dem=0 
+    for i in range(0,len(L),1):
+        if L[i]%2==0:
+            tong= tong+L[i] 
+            dem=dem+1 
+    return tong,dem 
+def TBC(tong,dem):
+    if dem>0:
+        TBC=tong/dem
+        print('TBC=',TBC,sep='') 
+    else:
+        print('TBC=0')
+    
+L=Nhap()
+demSND=TinhSND(L)
+tong,dem=TinhTBC(L)
+TBC=TBC(tong,dem) 
+
+            

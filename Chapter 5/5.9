@@ -1,0 +1,33 @@
+# Bài 5.9 — Tìm phần tử chung giữa hai danh sách
+# Đề bài:
+# Nhập vào hai số nguyên 
+# 𝑛
+#  và 
+# 𝑚
+# .
+# Nhập 
+# 𝑛
+#  số nguyên lưu vào danh sách L1, nhập 
+# 𝑚
+#  số nguyên lưu vào danh sách L2.
+# Tạo danh sách L3 chỉ chứa các phần tử chung giữa L1 và L2, không trùng nhau.
+# 
+# Ví dụ:
+# Code
+# n = 3, m = 2
+# L1 = [2, 3, 5]
+# L2 = [3, 2]
+# → L3 = [3, 2]
+
+n = int(input("Nhập số phần tử của L1: "))
+m = int(input("Nhập số phần tử của L2: "))
+
+print("Nhập các phần tử cho L1:")
+L1 = [int(input()) for _ in range(n)]
+
+print("Nhập các phần tử cho L2:")
+L2 = [int(input()) for _ in range(m)]
+
+L3 = list(set(L1) & set(L2))  # giao giữa hai tập hợp, loại bỏ trùng lặp
+
+print("Các phần tử chung (L3):", L3)

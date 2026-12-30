@@ -1,0 +1,20 @@
+Toan=int(input()) 
+Ly=int(input()) 
+Hoa=int(input())  
+DTB=(Hoa+Toan*2+Ly*3)/6
+if Toan < 0 or Ly < 0 or Hoa < 0:
+    print('Invalid')
+if DTB<3:
+    print('Poor') 
+elif 3<=DTB<5:
+    print('Weak') 
+elif 5<=DTB<6:
+    print('Average') 
+elif 6<=DTB<7:
+    print('Fair') 
+elif 7<=DTB<8:
+    print('Good') 
+elif 8<=DTB<9:
+    print('Very Good') 
+elif 9<=DTB<=10:
+    print('Excellent') 

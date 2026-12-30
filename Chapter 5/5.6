@@ -1,0 +1,43 @@
+# 5.6. Viết chương trình nhập vào từ bàn phím 10 số nguyên và lưu vào một List A. Hãy hoán đổi giá trị
+# của 2 phần tử nằm cạnh nhau (theo từng đôi) trong List. Và in lên màn hình List kết quả sau khi xử lý.
+# 5
+# 7
+# 2
+# 6
+# 3
+# 7
+# 8
+# 9
+# 1
+# 2
+# 7 5 6 2 7 3 9 8 2 1
+# Gợi ý:
+# - Để hoán đổi giá trị theo cặp phần tử, sử dụng thêm List B để lưu trữ tập kết quả
+# - Cho vòng lặp i=0.. (n-2) step=2
+# o B[i]=A[i+1]
+# o B[i+1]=A[i] 
+def Nhap():
+    A=[]
+    for i in range(10):
+        so=int(input())
+        A.append(so)
+    return A
+def Hoandoi(A):
+    B=[]
+    for i in range(0,9,2): #NOTE:len(A)-1, vi đang lam viec voi index 
+       B.append(A[i+1])  # Thêm phần tử thứ i+1 vào B VD:số có index 8+1=>vị tris 10 
+       B.append(A[i])    # Thêm phần tử thứ i vào B   VD: số có index 8=>vị trí 9 
+    return B  # Trả về danh sách B đã hoán đổi
+A=Nhap()
+B=Hoandoi(A) 
+print(*B) 
+        
+#GIAI THICH:
+#         #Lần 1: i = 0
+# Phần tử A[i] là A[0] = 1.
+# Phần tử A[i+1] là A[1] = 2.
+# Chúng ta hoán đổi và thêm vào danh sách B:
+
+# B.append(A[i+1]) sẽ thêm 2 vào B.
+# B.append(A[i]) sẽ thêm 1 vào B.
+# Sau lần hoán đổi này, B = [2, 1].)

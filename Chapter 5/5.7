@@ -1,0 +1,30 @@
+# 5.7. Viết chương trình nhập vào một số nguyên n (n>0) và n số nguyên lưu vào List L.
+# Thực hiện loại bỏ những phần tử có giá trị trùng nhau và lưu tập mới vào List M. In
+# lên màn hình các phần tử trong M.
+# n=5
+# 2
+# 4
+# 2
+# 5
+# 4
+# 2 4 5
+def Nhap():
+    n=int(input('n='))
+    L=[]
+    if n>0:
+        for i in range(n):
+            so=int(input())
+            L.append(so) 
+    return L
+def LoaiPTtrung(L):
+    M=[]
+    for i in range(0,len(L)):
+        if L[i] not in M:
+            M.append(L[i])
+    return M
+L=Nhap()
+M=LoaiPTtrung(L) 
+print(*M) 
+# for num in M:
+#     print(num, end=' ')  # In từng phần tử và cách nhau một dấu cách
+            
